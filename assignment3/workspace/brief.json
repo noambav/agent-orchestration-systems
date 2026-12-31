@@ -1,0 +1,52 @@
+{
+  "audience": "סטודנטים שמכירים Python ועשו קריאה פשוטה למודל שפה, אך לא עבדו עם LangGraph או Deep Agents",
+  "goals": [
+    "להסביר מה כל אחת מארבע הרמות מוסיפה, ועל מה היא נשענת",
+    "להראות את אותה משימה בקוד בכל רמה",
+    "להבחין בין מה שהספרייה שומרת ומנהלת לבין מה שנשאר באחריות המפתח",
+    "לבחור רמה מתאימה למשימה, בלי להניח שרמה גבוהה יותר נותנת תשובה טובה יותר"
+  ],
+  "language": "he",
+  "slide_count": 24,
+  "shared_scenario": {
+    "description": "עוזר קורסים שעונה על שאלות של סטודנטים מתוך קטלוג מקומי קטן",
+    "question": "מהן דרישות הקדם של הקורס AI101?",
+    "correct_answer": "CS100",
+    "data_file": "/examples/catalog.py",
+    "tool_name": "find_course",
+    "extension_for_agent_harness": "אותו עוזר מכין מדריך לימוד לקורס AI101 ושומר אותו בקובץ guide.md"
+  },
+  "must_show": [
+    {
+      "topic": "איך יוצרים את llm, שמשמש את הדוגמאות שקוראות למודל",
+      "names": [
+        "ChatOpenAI",
+        "llm ="
+      ]
+    },
+    {
+      "topic": "מה התפקיד של כל סוג הודעה",
+      "names": [
+        "SystemMessage",
+        "HumanMessage",
+        "AIMessage",
+        "ToolMessage"
+      ]
+    }
+  ],
+  "examples": "/examples/README.md",
+  "allowed_sources": [
+    "lab1",
+    "lab2",
+    "lab3",
+    "lab4",
+    "langchain-models",
+    "langchain-tools",
+    "langchain-agents",
+    "langgraph-graph-api",
+    "deepagents-overview",
+    "deepagents-skills",
+    "deepagents-backends",
+    "python-pptx"
+  ]
+}

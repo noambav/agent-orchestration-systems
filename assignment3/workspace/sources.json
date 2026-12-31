@@ -1,0 +1,86 @@
+[
+  {
+    "id": "lab1",
+    "title": "Lab 1: Building blocks",
+    "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/1_lab1.ipynb",
+    "kind": "course_lab",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "id": "lab2",
+    "title": "Lab 2: LangGraph",
+    "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/2_lab2.ipynb",
+    "kind": "course_lab",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "id": "lab3",
+    "title": "Lab 3: create_agent",
+    "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/3_lab3.ipynb",
+    "kind": "course_lab",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "id": "lab4",
+    "title": "Lab 4: Deep Agents",
+    "url": "https://github.com/ed-donner/agents/blob/f940128bf4bd671159a85ff9cdecb18faebbe300/4_langchain_langgraph/4_lab4.ipynb",
+    "kind": "course_lab",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "id": "langchain-models",
+    "title": "LangChain: Models",
+    "url": "https://docs.langchain.com/oss/python/langchain/models",
+    "kind": "official_docs",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "id": "langchain-tools",
+    "title": "LangChain: Tools",
+    "url": "https://docs.langchain.com/oss/python/langchain/tools",
+    "kind": "official_docs",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "id": "langchain-agents",
+    "title": "LangChain: Agents",
+    "url": "https://docs.langchain.com/oss/python/langchain/agents",
+    "kind": "official_docs",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "id": "langgraph-graph-api",
+    "title": "LangGraph: Graph API",
+    "url": "https://docs.langchain.com/oss/python/langgraph/graph-api",
+    "kind": "official_docs",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "id": "deepagents-overview",
+    "title": "Deep Agents: Overview",
+    "url": "https://docs.langchain.com/oss/python/deepagents/overview",
+    "kind": "official_docs",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "id": "deepagents-skills",
+    "title": "Deep Agents: Skills",
+    "url": "https://docs.langchain.com/oss/python/deepagents/skills",
+    "kind": "official_docs",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "id": "deepagents-backends",
+    "title": "Deep Agents: Backends",
+    "url": "https://docs.langchain.com/oss/python/deepagents/backends",
+    "kind": "official_docs",
+    "checked_on": "2026-12-31"
+  },
+  {
+    "id": "python-pptx",
+    "title": "python-pptx: Presentations",
+    "url": "https://python-pptx.readthedocs.io/en/latest/user/presentations.html",
+    "kind": "official_docs",
+    "checked_on": "2026-12-31"
+  }
+]

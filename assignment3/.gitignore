@@ -1,0 +1,10 @@
+/instructions/
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.claude/
+/workspace/local-checks/
+# Early trials that did not finish; changes.md describes them.
+/workspace/runs/20261231-16*/

@@ -1,0 +1,95 @@
+{
+  "outcome": "passed",
+  "stopped_because": null,
+  "folder": "/runs/20261231-202901",
+  "deck": "/runs/20261231-202901/round-1/four-levels.pptx",
+  "rounds": [
+    {
+      "number": 1,
+      "outline_checks": [
+        {
+          "changed_slides": [
+            "01-opening.json",
+            "02-goals.json",
+            "03-architecture.json",
+            "04-bb-mechanism.json",
+            "05-bb-model.json",
+            "06-bb-tool.json",
+            "07-bb-example.json",
+            "08-bb-use.json",
+            "09-or-mechanism.json",
+            "10-or-state.json",
+            "11-or-example.json",
+            "12-or-use.json",
+            "13-ag-mechanism.json",
+            "14-ag-example.json",
+            "15-ag-use.json",
+            "16-ah-mechanism.json",
+            "17-ah-example.json",
+            "18-ah-use.json",
+            "19-comparison.json",
+            "20-choose.json",
+            "21-how.json",
+            "22-checks.json",
+            "23-summary.json",
+            "24-sources.json"
+          ],
+          "findings": [
+            {
+              "check": "readability",
+              "message": "\"‎create_deep_agent‎: תכנון, קבצים, עוזרי…\" has a word or code expression wider than its box; shorten it",
+              "slide_id": "architecture"
+            }
+          ]
+        },
+        {
+          "changed_slides": [
+            "03-architecture.json"
+          ],
+          "findings": []
+        }
+      ],
+      "build": {
+        "status": "passed",
+        "outline": "/runs/20261231-202901/round-1/outline.json",
+        "deck": "/runs/20261231-202901/round-1/four-levels.pptx",
+        "slide_count": 24,
+        "findings": []
+      }
+    }
+  ],
+  "limits": {
+    "model_calls": 150,
+    "minutes": 30.0
+  },
+  "model_calls": 6,
+  "input_tokens": 142107,
+  "output_tokens": 17253,
+  "files_read": [
+    "/skills/four-levels-he-deck/SKILL.md",
+    "/brief.json",
+    "/examples/README.md",
+    "/skills/four-levels-he-deck/references/slide-types.md",
+    "/examples/agent_harness_guide.py",
+    "/examples/building_blocks_tool.py",
+    "/examples/agent_basic.py",
+    "/examples/catalog.py",
+    "/examples/orchestration_graph.py",
+    "/examples/agent_memory.py",
+    "/examples/orchestration_state.py",
+    "/examples/building_blocks_loop.py",
+    "/sources/lab1.md",
+    "/examples/building_blocks_model.py",
+    "/sources/lab2.md",
+    "/sources/lab3.md",
+    "/sources/lab4.md",
+    "/sources/langchain-models.md",
+    "/sources/langchain-tools.md",
+    "/sources/langchain-agents.md",
+    "/sources/langgraph-graph-api.md",
+    "/sources/deepagents-overview.md",
+    "/sources/deepagents-skills.md",
+    "/sources/deepagents-backends.md",
+    "/sources/python-pptx.md"
+  ]
+}
